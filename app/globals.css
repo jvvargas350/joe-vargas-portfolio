@@ -197,19 +197,42 @@ footer {
 }
 
 @media (max-width: 860px) {
+  body { font-size: 15px; }
   .layout { grid-template-columns: 1fr; }
   .side {
     position: static;
     height: auto;
-    padding: 44px 28px 28px;
+    padding: 32px 22px 24px;
     border-right: none;
     border-bottom: 1px solid var(--border);
   }
+  .side > div:first-child {
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    column-gap: 16px;
+    align-items: center;
+  }
+  .photo { width: 60px; height: 60px; margin: 0; grid-row: span 2; }
+  .side h1 { font-size: 29px; margin: 0; }
+  .role { font-size: 16px; margin: 2px 0 0; }
+  .intro { grid-column: 1 / -1; max-width: none; margin-top: 18px; font-size: 15px; }
   .menu { display: none; }
-  .social { margin-top: 28px; }
-  .main { padding: 36px 28px 12px; }
-  section { margin-bottom: 52px; }
-  .row { grid-template-columns: 1fr; gap: 4px; }
-  .skill-row { grid-template-columns: 1fr; gap: 2px; }
-  .bar-row { grid-template-columns: 118px 1fr 40px; }
+  .social { margin-top: 20px; gap: 18px; }
+  .main { padding: 32px 22px 8px; max-width: none; }
+  section { margin-bottom: 48px; scroll-margin-top: 16px; }
+  .main p { font-size: 15px; }
+  .row { grid-template-columns: 1fr; gap: 2px; padding: 18px 0; }
+  .when {
+    font-size: 11.5px;
+    font-weight: 650;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0;
+  }
+  .row h3 { font-size: 16px; }
+  .row p { font-size: 14.5px; }
+  .flow { white-space: normal; overflow-x: visible; line-height: 1.7; word-break: break-word; }
+  .skill-row { grid-template-columns: 1fr; gap: 2px; padding: 10px 0; }
+  .bar-row { grid-template-columns: 104px 1fr 38px; font-size: 12px; }
+  footer { padding-bottom: 24px; }
 }
