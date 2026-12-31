@@ -58,7 +58,7 @@ const projects = [
   {
     when: "Coursework",
     title: "Mini-TCP",
-    href: null,
+    href: "https://github.com/jvvargas350/mini-tcp",
     visual: "CLOSED → LISTEN → SYN_RCVD → ESTABLISHED → FIN_WAIT → TIME_WAIT",
     body: "Implemented a simplified TCP protocol in Java over UDP, for reliable communication on an unreliable network layer. The core is a finite state machine covering connection establishment, graceful termination, and the states in between. Retransmission timers and acknowledgment handling provide packet loss recovery, duplicate control packets are handled, and a demultiplexer routes incoming datagrams to the right connection.",
     tech: "Java · UDP · state machines · socket programming · timers",
